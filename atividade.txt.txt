@@ -1,0 +1,6 @@
+Atividade prática de Gerenciamento de Configuração
+Aluno: Uelinton Santana dos Santos
+Disciplina: Projeto de Software
+Faculdade: Anhanguera
+
+Este arquivo foi criado para demonstrar o uso do Git e GitHub no controle de versões.
